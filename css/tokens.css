@@ -1,24 +1,89 @@
 :root {
-  --kb-paper: #FDFCF8;
-  --kb-ink: #18201B;
-  --kb-muted: #5B6B61;
+  --kb-paper: #F5F3EA;
+  --kb-raised: #FDFCF7;
+  --kb-ink: #15201A;
+  --kb-muted: #56675C;
+  --kb-faint: #8A998F;
   --kb-rule: #2C4B3B;
-  --kb-rule-soft: #C9D6CD;
+  --kb-rule-soft: #CBD6CD;
   --kb-shade: #E4EFE7;
-  --kb-tint: #F2F7F3;
+  --kb-tint: #ECF2ED;
   --kb-green: #2C4B3B;
+  --kb-green-deep: #1C3328;
   --kb-green-light: #7DB896;
   --kb-accent: #E2621A;
+  --kb-accent-ink: #B4460A;
   --kb-accent-soft: #F6CBA8;
+  --kb-on-accent: #FFFFFF;
   --kb-link: #1F6B45;
   --kb-link-visited: #8F3D10;
+  --kb-ok: #2F9A5F;
+  --kb-warn: #D08A0E;
+  --kb-err: #C8372D;
+  --kb-grid: rgb(44 75 59 / 0.10);
+  --kb-shadow-color: var(--kb-green-deep);
 
   --kb-font-body: "JetBrains Mono", ui-monospace, "DejaVu Sans Mono", monospace;
   --kb-font-mono: var(--kb-font-body);
 
-  --kb-width: 880px;
+  --kb-width: 960px;
+  --kb-radius: 3px;
 
   color-scheme: light;
 }
 
-/* aquí iba el antiguo tema oscuro */
+:root[data-kb-theme="dark"] {
+  --kb-paper: #0E1D15;
+  --kb-raised: #13281C;
+  --kb-ink: #E8EEE3;
+  --kb-muted: #9CB3A4;
+  --kb-faint: #6A8374;
+  --kb-rule: #6FA584;
+  --kb-rule-soft: #25402F;
+  --kb-shade: #1C3328;
+  --kb-tint: #152B1F;
+  --kb-green: #8CCBA4;
+  --kb-green-deep: #050C08;
+  --kb-accent: #F27A36;
+  --kb-accent-ink: #F79A62;
+  --kb-accent-soft: #5C2E12;
+  --kb-on-accent: #0E1D15;
+  --kb-link: #8FD1A8;
+  --kb-link-visited: #F2A36B;
+  --kb-ok: #4FD18A;
+  --kb-warn: #F2C14E;
+  --kb-err: #FF6B5E;
+  --kb-grid: rgb(125 184 150 / 0.08);
+  --kb-shadow-color: #000;
+
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-kb-theme="light"]) {
+    --kb-paper: #0E1D15;
+    --kb-raised: #13281C;
+    --kb-ink: #E8EEE3;
+    --kb-muted: #9CB3A4;
+    --kb-faint: #6A8374;
+    --kb-rule: #6FA584;
+    --kb-rule-soft: #25402F;
+    --kb-shade: #1C3328;
+    --kb-tint: #152B1F;
+    --kb-green: #8CCBA4;
+    --kb-green-deep: #050C08;
+    --kb-accent: #F27A36;
+    --kb-accent-ink: #F79A62;
+    --kb-accent-soft: #5C2E12;
+    --kb-on-accent: #0E1D15;
+    --kb-link: #8FD1A8;
+    --kb-link-visited: #F2A36B;
+    --kb-ok: #4FD18A;
+    --kb-warn: #F2C14E;
+    --kb-err: #FF6B5E;
+    --kb-grid: rgb(125 184 150 / 0.08);
+    --kb-shadow-color: #000;
+
+    color-scheme: dark;
+  }
+}
